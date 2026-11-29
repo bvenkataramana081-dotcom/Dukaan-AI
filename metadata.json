@@ -1,0 +1,6 @@
+{
+  "name": "Dukaan AI",
+  "description": "Voice-based ordering application powered by Gemini AI",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
